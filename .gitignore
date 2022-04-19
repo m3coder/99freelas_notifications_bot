@@ -1,5 +1,4 @@
 .venv
-.vscode
 
 # Ignorando arquivos poetry pq o cara odeia poetry
 poetry.lock
@@ -9,3 +8,5 @@ pyproject.toml
 config.yml
 
 __pycache__/
+config.bat
+node_modules
